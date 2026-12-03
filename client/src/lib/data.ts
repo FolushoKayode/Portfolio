@@ -55,7 +55,8 @@ export type Project = {
   title: string;
   description: string;
   image: string;
-  isGroupProject?: boolean;
+  projectType?: "Group Project" | "Individual Project";
+  skillTags?: string[];
   buttons: {
     label: string;
     link: string;
@@ -68,11 +69,18 @@ export type Project = {
 export const projectsData: Project[] = [
   {
     id: "project-b",
-    title: "AI, Upskilling & Affordability",
+    title: "AI, Upskilling and Affordability Analysis",
     description:
-      "A data-driven analysis on how the AI revolution is reshaping job stability for middle-aged workers in the Durham Region and GTA. The group project uses statistical analysis and data visualization to examine AI adoption, workforce upskilling, affordability, and workforce readiness.",
+      "Applied statistical analysis and data visualization to assess AI adoption, job stability, workforce upskilling, and training affordability among middle-aged workers in Durham Region and the Greater Toronto Area, generating insights into workforce readiness and AI-driven transformation.",
     image: "/project-b.png",
-    isGroupProject: true,
+    projectType: "Group Project",
+    skillTags: [
+      "Statistical Analysis",
+      "Data Visualization",
+      "Artificial Intelligence",
+      "Business Analytics",
+      "Data Storytelling",
+    ],
     buttons: [
       {
         label: "View Presentation",
@@ -90,11 +98,19 @@ export const projectsData: Project[] = [
   },
   {
     id: "project-e",
-    title: "Litmus Trading Analytics Platform",
+    title: "Litmus Multi-Strategy Algorithmic Trading Analytics Platform",
     description:
-      "A Multi-Strategy Algorithmic Trading Analytics Platform Using Python, Backtrader, and Streamlit. The group project uses Python and Streamlit to analyze and evaluate algorithmic trading strategies, focusing on performance, system behaviour, and outcome metrics.",
+      "Evaluated algorithmic trading strategies using an interactive analytics platform built with Python, Backtrader, and Streamlit, applying historical backtesting, performance metrics, and data visualization to support comparative strategy analysis.",
     image: "/Project-ee.png",
-    isGroupProject: true,
+    projectType: "Group Project",
+    skillTags: [
+      "Python",
+      "Streamlit",
+      "Backtrader",
+      "Financial Analytics",
+      "Data Visualization",
+      "Strategy Backtesting",
+    ],
     buttons: [
       {
         label: "View Presentation",
@@ -103,7 +119,7 @@ export const projectsData: Project[] = [
         isExternal: true,
       },
       {
-        label: "View Github Python File",
+        label: "View GitHub Notebook",
         link: "https://github.com/FolushoKayode/Litmus-Trading-Analytics-Platform-/blob/main/Backtestapp.ipynb",
         type: "secondary",
         isExternal: true,
@@ -114,17 +130,25 @@ export const projectsData: Project[] = [
     id: "project-a",
     title: "Redesign of Florence Nightingale's Coxcomb Diagram",
     description:
-      "A technical reproduction and redesign of the famous Coxcomb diagram using Python.",
+      "Independently recreated and redesigned Florence Nightingale's historical mortality visualization using Python and Plotly, applying interactive data visualization and storytelling techniques to improve the interpretability and communication of complex historical data.",
     image: "/project-a.png",
+    projectType: "Individual Project",
+    skillTags: [
+      "Python",
+      "Plotly",
+      "Interactive Data Visualization",
+      "Data Storytelling",
+      "Visual Design",
+    ],
     buttons: [
       {
-        label: "View Redesign",
+        label: "View Interactive Visualization",
         link: "/coxcomb.html",
         type: "primary",
         isExternal: true,
       },
       {
-        label: "View Github Python File",
+        label: "View GitHub Notebook",
         link: "https://github.com/FolushoKayode/Florence-Nightingale-Coxcomb-Redesign/blob/main/Redesign%20of%20Florence%20Nightingale's%20Coxcomb%20Diagram_Mofoluwasho%20Kayode.ipynb",
         type: "secondary",
         isExternal: true,
@@ -175,19 +199,28 @@ export const projectsData: Project[] = [
   },
   {
     id: "project-f",
-    title: "Impact of Visible Homelessness",
+    title: "Homelessness and Retail Performance Analysis",
     description:
-      "An Analytical Assessment of the Impact of Visible Homelessness on Retail Store Performance in Downtown Toronto.",
+      "Integrated three public datasets containing over 106,000 source records, applying data cleaning, transformation, multiple linear regression, and model validation to assess relationships between shelter usage, pedestrian traffic, and retail sales in Toronto.",
     image: "/Project-ff.png",
+    projectType: "Group Project",
+    skillTags: [
+      "Data Integration",
+      "Data Cleaning",
+      "Statistical Modelling",
+      "Multiple Linear Regression",
+      "Model Validation",
+      "Data Analytics",
+    ],
     buttons: [
       {
-        label: "View Presentation",
+        label: "View Project Proposal",
         link: "https://drive.google.com/file/d/1wE5_LvnJndQiAP1ozMfzbc5nVJc39hCt/view?usp=sharing",
         type: "primary",
         isExternal: true,
       },
       {
-        label: "View Report",
+        label: "View Analytical Report",
         link: "https://drive.google.com/file/d/1F3ZiT11wF925fwBMFq3pREu-8VVWzQEH/view?usp=sharing",
         type: "secondary",
         isExternal: true,

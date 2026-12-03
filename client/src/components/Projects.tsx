@@ -29,7 +29,7 @@ export default function Projects() {
             <h3 className="text-3xl md:text-4xl font-bold text-primary">Featured Projects</h3>
           </div>
           <p className="text-muted-foreground max-w-md mt-4 md:mt-0">
-            A collection of my work in data analysis, visualization, and business intelligence.
+            A selection of applied projects in business analytics, data analytics, artificial intelligence, and data visualization.
           </p>
         </div>
 
@@ -37,6 +37,7 @@ export default function Projects() {
           {featuredProjects.map((project, index) => (
             <motion.div
               key={project.id}
+              className="h-full"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -52,19 +53,31 @@ export default function Projects() {
                   <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-300" />
                 </div>
                 <CardHeader className="pb-4">
-                  {project.isGroupProject && (
-                    <span className="mb-2 inline-flex w-fit rounded-full bg-secondary/10 px-3 py-1 text-xs font-semibold tracking-wide text-secondary">
-                      Group project
-                    </span>
-                  )}
-                  <CardTitle className="text-xl font-bold text-primary group-hover:text-secondary transition-colors">
+                  <CardTitle className="break-words text-xl font-bold text-primary group-hover:text-secondary transition-colors">
                     {project.title}
                   </CardTitle>
+                  {project.projectType && (
+                    <p className="mt-2 text-sm font-medium text-muted-foreground">
+                      {project.projectType}
+                    </p>
+                  )}
                 </CardHeader>
                 <CardContent className="flex-grow">
                   <CardDescription className="text-base leading-relaxed">
                     {project.description}
                   </CardDescription>
+                  {project.skillTags && project.skillTags.length > 0 && (
+                    <div className="mt-5 flex flex-wrap gap-2">
+                      {project.skillTags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="inline-flex items-center rounded-full border border-secondary/20 bg-secondary/5 px-2.5 py-1 text-xs font-medium text-primary/80"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                 </CardContent>
                 <CardFooter className="flex flex-col gap-3 pt-4 border-t border-gray-50 bg-gray-50/50">
                   {project.buttons.map((btn, idx) => (
