@@ -17,34 +17,34 @@ export const siteConfig = {
 export const heroData = {
   headline: "Business Analysis | Data Analytics | Artificial Intelligence",
   subheadline:
-    "I connect business needs with data and technology, clarifying problems, uncovering useful insights, and helping teams improve processes and make informed decisions. I’m especially interested in applying AI to practical business challenges.",
+    "I connect business needs with data and technology, clarifying problems, uncovering useful insights, and helping teams improve processes and make informed decisions. I leverage analytics and AI to address practical business challenges.",
 };
 
 export const aboutData = {
   title: "About Me",
   content: [
-    "I’m a technology professional whose work spans business processes, systems, data, and software delivery. Across banking, financial services, and technology, I’ve worked with cross-functional teams to clarify needs, validate workflows, and improve how solutions support the people who use them.",
-    "With a Master of Business Analytics and Artificial Intelligence from Ontario Tech University, I combine business analysis with data-driven thinking. I’m interested in using analytics and emerging AI responsibly to identify practical opportunities, improve processes, and support better decisions.",
+    "I'm an experienced technology professional whose work spans business processes, systems, data, and software delivery. Across banking, financial services, and technology, I've worked with cross-functional teams to clarify needs, validate workflows, and improve how solutions support the people who use them.",
+    "With a Master of Business Analytics and Artificial Intelligence from Ontario Tech University, I combine business analysis with data-driven thinking, applying analytics and emerging AI responsibly to identify practical opportunities, improve processes, and support better decisions.",
   ],
   whatIBring: [
     {
       title: "Business Understanding",
-      description: "Connecting business needs with practical technology solutions",
+      description: "Translating business needs into clear requirements and practical technology solutions.",
       icon: Users,
     },
     {
       title: "Analytical Thinking",
-      description: "Exploring data to uncover patterns and support informed decision-making",
+      description: "Analyzing data to uncover patterns, generate insights, and support informed decision-making.",
       icon: BarChart2,
     },
     {
       title: "Practical AI Applications",
-      description: "Applying AI tools to improve workflows and problem-solving",
+      description: "Leveraging AI tools to improve workflows, productivity, and business problem-solving.",
       icon: Brain,
     },
     {
       title: "Solution Validation",
-      description: "Ensuring solutions meet business needs and work as intended.",
+      description: "Validating systems, data, and workflows to ensure solutions meet business requirements.",
       icon: Lightbulb,
     },
   ],

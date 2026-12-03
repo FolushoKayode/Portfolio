@@ -11,7 +11,7 @@ export default function Footer() {
               Let's Connect and Explore Opportunities
             </h2>
             <p className="text-xl text-white/70 mb-8">
-              I'm open to opportunities where I can contribute my experience in business analysis, data analytics, and technology while exploring practical applications of AI.
+              I'm open to opportunities where I can contribute my experience in business analysis, data analytics, and technology while leveraging AI to address practical business challenges.
             </p>
             <a 
               href={`mailto:${siteConfig.email}`}
